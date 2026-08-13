@@ -17,4 +17,4 @@ COPY --from=builder /app/apps/api/package.json apps/api/package.json
 COPY --from=builder /app/apps/api/prisma apps/api/prisma
 
 EXPOSE 3101
-CMD ["node", "apps/api/dist/main"]
+CMD ["node", "apps/api/dist/src/main"]
